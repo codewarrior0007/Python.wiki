@@ -1,0 +1,2 @@
+---
+Part of the [codewarrior0007/Python](https://github.com/codewarrior0007/Python) repo · [View README](https://github.com/codewarrior0007/Python/tree/branch1) · Scripts written for learning and demonstration in authorized environments only.
